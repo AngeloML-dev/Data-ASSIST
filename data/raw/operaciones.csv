@@ -1,0 +1,14 @@
+id,fecha,area,responsable,estado,monto
+1001,2026-12-01,Ventas, Ana ,Completo,500.0
+1002,2026-12-01,Soporte,Luis,Pendiente,300.0
+1003,2026-12-02,ventas,Ana,Completo,700.0
+1004,2026-12-02,Marketing ,Pedro,Pendiente,250.0
+1005,2026-12-03,Soporte,Luis,Completo,400.0
+1006,2026-12-03,Ventas,,Pendiente,600.0
+1007,2026-12-04,Marketing,Pedro,Completo,
+1008,2026-12-04,Soporte,Luis,Completo,200.0
+1008,2026-12-04,Soporte,Luis,Completo,200.0
+1009,04/12/2026,VENTAS,Ana,completo,450.0
+1010,2026-12-05,Marketing,Pedro,En proceso,-50.0
+1011,fecha incorrecta,Soporte,Luis,Pendiente,150.0
+1012,2026-12-05,,Ana,Completo,800.0
