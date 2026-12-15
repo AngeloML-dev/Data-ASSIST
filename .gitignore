@@ -9,5 +9,5 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Kilo local (config de agentes del proyecto incluida, estado no)
-.kilo/agent-manager.json
+# Kilo local (agentes y estado, no forman parte del proyecto)
+.kilo/
